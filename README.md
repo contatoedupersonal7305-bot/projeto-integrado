@@ -19,9 +19,6 @@ Abaixo estão os integrantes do grupo, seus respectivos perfis e um resumo das p
 | **[Nome do Integrante 1]** | [GitHub](https://github.com/usuario1) \| [LinkedIn](https://linkedin.com/in/usuario1) | Desenvolvimento da arquitetura do back-end, criação das APIs REST e integração com o banco de dados. |
 | **[Nome do Integrante 2]** | [GitHub](https://github.com/usuario2) \| [LinkedIn](https://linkedin.com/in/usuario2) | Prototipação de telas (UI/UX), desenvolvimento do front-end responsivo e testes de usabilidade. |
 | **[Nome do Integrante 3]** | [GitHub](https://github.com/usuario3) \| [LinkedIn](https://linkedin.com/in/usuario3) | Levantamento de requisitos, documentação técnica, modelagem de dados e roteiro/edição do vídeo pitch. |
-| **[Nome do Integrante 4]** | [GitHub](https://github.com/usuario4) \| [LinkedIn](https://linkedin.com/in/usuario4) | Configuração de deploy (CI/CD), testes automatizados e segurança da aplicação. |
-
-*(Dica: Adicione ou remova linhas da tabela conforme o tamanho da sua equipe).*
 
 ---
 
