@@ -17,7 +17,7 @@ Abaixo estão os integrantes do grupo, seus respectivos perfis e um resumo das p
 | Integrante | Perfil (GitHub / GitLab / LinkedIn) | Principal Contribuição Técnica |
 | :--- | :--- | :--- |
 | **Eduardo Miranda de Carvalho** | [GitHub](https://github.com/contatoedupersonal7305-bot) \| [LinkedIn](https://www.linkedin.com/in/eduardo-miranda-de-carvalho-97756b424/) | Desenvolvimento da Landing Page (HTML/CSS) responsivo para Desktop e Celular e protótipo Figma, Estruturação dos Contêineres, Configuração de Rede e Requisitos (ARI).  |
-| **Nicolas Mendes de Souza** | [GitHub](https://github.com/YunikNR) \|  | Desenvolvimento do Sistema utilizando o Streamlit (Python), conexão com o Bancos de Dados (SQLite), e Planejamento da Regra de Negócio e Requisitos não Funcionais, desenvolvimento da integração ao Docker.
+| **Nicolas Mendes de Souza** | [GitHub](https://github.com/YunikNR) \|  | [LinkedIn]() | Desenvolvimento do Sistema utilizando o Streamlit (Python), conexão com o Bancos de Dados (SQLite), e Planejamento da Regra de Negócio e Requisitos não Funcionais, desenvolvimento da integração ao Docker. |
 | **Rodrigo Silva Souza** | [GitHub](https://github.com/HenderPower) \| [LinkedIn](https://www.linkedin.com/in/rodrigo-silva-souza-59aaa834b/) | Documentação Técnica do Projeto, Levantamento de Requisitos Funcionais e Requisitos (ARI), Protótipo WireFrame do Sistema e Configuração de Rede e DNS. |
 
 ---
