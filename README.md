@@ -27,13 +27,12 @@ Abaixo estão os integrantes do grupo, seus respectivos perfis e um resumo das p
 Todos os documentos, códigos, protótipos e apresentações estão organizados nos links diretos abaixo:
 
 ### 💻 Código-Fonte
-* **Repositório Front-end:** [Acessar Código Front-end](./caminho-ou-link-aqui)
-* **Repositório Back-end:** [Acessar Código Back-end](./caminho-ou-link-aqui)
-* **Scripts de Banco de Dados:** [Acessar Scripts SQL](./caminho-ou-link-aqui)
+* **Repositório HTML e CSS:** [Acessar Código Front-end](./caminho-ou-link-aqui)
+* **Repositório Streamlit:** [Acessar Código Back-end](./caminho-ou-link-aqui)
 
 ### 🎨 Protótipos e Design
-* **Protótipo Navegável (Figma):** [Visualizar no Figma](https://figma.com/seu-link-aqui)
-* **Fluxograma / Arquitetura do Sistema:** [Visualizar Diagrama](./caminho-ou-link-aqui)
+* **Protótipo Navegável Landing Page (Figma):** [Visualizar no Figma](https://figma.com/seu-link-aqui)
+* **Protótipo de baixa Fidelidade do Sistema (Streamlit):** [Visualizar Wireframe](./caminho-ou-link-aqui)
 
 ### 📄 Documentação (PDFs)
 * **Documento de Visão / Requisitos:** [Baixar PDF](./docs/documento-visao.pdf)
