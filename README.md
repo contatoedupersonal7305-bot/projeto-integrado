@@ -1,12 +1,12 @@
-# 🚀 [Nome do Projeto]
+# 🍫 ChocoCren
 
-> [Insira aqui uma frase curta e impactante descrevendo o objetivo principal do projeto.]
+> Buscamos fazer a diferença com a nossa Indústria de Chocolates. Quanto mais sabor, mais momentos para celebrar!
 
 ---
 
 ## 📋 Sobre o Projeto
 
-[Escreva aqui um breve parágrafo contextualizando o problema que o projeto resolve, a solução proposta e as principais tecnologias utilizadas.]
+O projeto ChocoCren resolve a falta de presença digital e a dependência de controles manuais nas vendas e entregas de uma indústria de chocolates. A solução une uma Landing Page responsiva para captação de clientes a um sistema interno de gestão que automatiza estoque, pedidos e despacho de motoboys. Todo o ambiente foi desenvolvido em HTML5, CSS3, JavaScript, Python (Streamlit) e SQLite, operando em contêineres Docker (Web, App Python e DNS) sobre um servidor Linux Debian em rede local isolada.
 
 ---
 
