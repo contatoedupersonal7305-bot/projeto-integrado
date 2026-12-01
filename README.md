@@ -16,9 +16,9 @@ Abaixo estão os integrantes do grupo, seus respectivos perfis e um resumo das p
 
 | Integrante | Perfil (GitHub / GitLab / LinkedIn) | Principal Contribuição Técnica |
 | :--- | :--- | :--- |
-| **[Nome do Integrante 1]** | [GitHub](https://github.com/usuario1) \| [LinkedIn](https://linkedin.com/in/usuario1) | Desenvolvimento da arquitetura do back-end, criação das APIs REST e integração com o banco de dados. |
-| **[Nome do Integrante 2]** | [GitHub](https://github.com/usuario2) \| [LinkedIn](https://linkedin.com/in/usuario2) | Prototipação de telas (UI/UX), desenvolvimento do front-end responsivo e testes de usabilidade. |
-| **[Nome do Integrante 3]** | [GitHub](https://github.com/usuario3) \| [LinkedIn](https://linkedin.com/in/usuario3) | Levantamento de requisitos, documentação técnica, modelagem de dados e roteiro/edição do vídeo pitch. |
+| **Eduardo Miranda de Carvalho** | [GitHub](https://github.com/contatoedupersonal7305-bot) \| [LinkedIn](https://www.linkedin.com/in/eduardo-miranda-de-carvalho-97756b424/) | Desenvolvimento da Landing Page (HTML/CSS) responsivo para Desktop e Celular e protótipo Figma, Estruturação dos Contêineres, Configuração de Rede e Requisitos (ARI).  |
+| **Nicolas Mendes de Souza** | [GitHub](https://github.com/YunikNR) \| Desenvolvimento do Sistema utilizando o Streamlit (Python), conexão com o Bancos de Dados (SQLite), e Planejamento da Regra de Negócio e Requisitos não Funcionais, desenvolvimento da integração ao Docker. |
+| **Rodrigo Silva Souza** | [GitHub](https://github.com/HenderPower) \| [LinkedIn](https://www.linkedin.com/in/rodrigo-silva-souza-59aaa834b/) | Documentação Técnica do Projeto, Levantamento de Requisitos Funcionais e Requisitos (ARI), Protótipo WireFrame do Sistema e Configuração de Rede e DNS. |
 
 ---
 
@@ -41,7 +41,7 @@ Todos os documentos, códigos, protótipos e apresentações estão organizados 
 * **Apresentação de Slides:** [Baixar PDF](./docs/apresentacao.pdf)
 
 ### 🎥 Vídeo de Demonstração
-* **Pitch e Demonstração do Sistema:** [Assistir no YouTube / Drive](https://youtu.be/HXQwszu1Gng)
+* **Pitch e Demonstração do Sistema:** [Youtube](https://youtu.be/HXQwszu1Gng)
 
 ---
 
