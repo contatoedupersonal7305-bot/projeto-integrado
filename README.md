@@ -41,7 +41,7 @@ Todos os documentos, códigos, protótipos e apresentações estão organizados 
 * **Apresentação de Slides:** [Baixar PDF](./docs/apresentacao.pdf)
 
 ### 🎥 Vídeo de Demonstração
-* **Pitch e Demonstração do Sistema:** [Assistir no YouTube / Drive](https://youtube.com/seu-link-aqui)
+* **Pitch e Demonstração do Sistema:** [Assistir no YouTube / Drive]([https://youtube.com/seu-link-aqui](https://youtu.be/HXQwszu1Gng))
 
 ---
 
