@@ -41,10 +41,10 @@ Todos os documentos, códigos, protótipos e apresentações estão organizados 
 * [Entrega](https://wireframe.cc/9Nbaas)  
 
 ### 📄 Documentação (PDFs)
-* **Ideia do Sistema:** [Baixar PDF](./docs/documento-visao.pdf)
+* **Ideia do Sistema:** [Baixar PDF](https://drive.google.com/file/d/11xoAjlTuJsiLYUUbIw9h6Y-xa5EIOxqq/view)
 * **Documento de Visão / Requisitos:** [Baixar PDF]()
 * **Relatório Técnico Final:** [Baixar PDF](./docs/relatorio-final.pdf)
-* **Apresentação de Slides:** [Baixar PDF](./docs/apresentacao.pdf)
+
 
 ### 🎥 Vídeo de Demonstração
 * **Pitch e Demonstração do Sistema:** [Youtube](https://youtu.be/HXQwszu1Gng)
