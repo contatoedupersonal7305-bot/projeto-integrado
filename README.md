@@ -27,15 +27,23 @@ Abaixo estão os integrantes do grupo, seus respectivos perfis e um resumo das p
 Todos os documentos, códigos, protótipos e apresentações estão organizados nos links diretos abaixo:
 
 ### 💻 Código-Fonte
-* **Repositório HTML e CSS:** [Acessar Código Front-end](./caminho-ou-link-aqui)
-* **Repositório Streamlit:** [Acessar Código Back-end](./caminho-ou-link-aqui)
+* **Repositório HTML e CSS:** [Acessar Código Landing Page](https://github.com/contatoedupersonal7305-bot/projeto-integrado.git)
+* **Repositório Streamlit:** [Acessar Código Back-end](https://github.com/HenderPower/Streamlist-ChocoCren.git)
 
 ### 🎨 Protótipos e Design
-* **Protótipo Navegável Landing Page (Figma):** [Visualizar no Figma](https://figma.com/seu-link-aqui)
-* **Protótipo de baixa Fidelidade do Sistema (Streamlit):** [Visualizar Wireframe](./caminho-ou-link-aqui)
+* **Protótipo Navegável Landing Page (Figma):** [Visualizar no Figma](https://www.figma.com/design/VaKmgdzJJN61AMk06YetYk/Projeto-Integrado?node-id=0-1&t=mI4fyUmzXu8w4nDU-1)
+
+  
+* **Protótipo de baixa Fidelidade do Sistema (Streamlit):**
+* [Visão Geral/Dashboard](https://wireframe.cc/mWbQT0)
+* [Produtos](https://wireframe.cc/WUai1W)
+* [Pedidos](https://wireframe.cc/0DGdUs)
+* [Entrega](https://wireframe.cc/9Nbaas)  
 
 ### 📄 Documentação (PDFs)
-* **Documento de Visão / Requisitos:** [Baixar PDF](./docs/documento-visao.pdf)
+* **Ideia do Sistema:** [Baixar PDF](./docs/documento-visao.pdf[Uploading Ideia do Sistema.pdf…]()
+)
+* **Documento de Visão / Requisitos:** [Baixar PDF](file:///C:/Users/26210939/Documents/Ideia%20do%20Sistema.pdf)
 * **Relatório Técnico Final:** [Baixar PDF](./docs/relatorio-final.pdf)
 * **Apresentação de Slides:** [Baixar PDF](./docs/apresentacao.pdf)
 
