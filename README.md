@@ -46,7 +46,7 @@ Todos os documentos, códigos, protótipos e apresentações estão organizados 
 * **Relatório Requisitos Funcionais:** [Acessar PDF](https://drive.google.com/file/d/1OVSqhg9RpoObhEgUKTuPrTor8LlIId4K/view)
 * **Relatório Requisitos Não Funcionais:** [Acessar PDF](https://drive.google.com/file/d/1B49e7ujc0Btb3tbXfO9_WRLAlzSlhp1a/view)
 * **Relatório Regra de Negócio:** [Acessar PDF](https://drive.google.com/file/d/1HsSwZdBiwUfQQhlSGiYFHGubKr0bo3HQ/view)
-* **Relatório Técnico Final:** [Acessar PDF]()
+* **Relatório Técnico Final:** [Acessar PDF](https://drive.google.com/file/d/1ZpkWedbpGcvChou28PeMWbWiTKdcu40t/view)
 
 
 ### 🎥 Vídeo de Demonstração
